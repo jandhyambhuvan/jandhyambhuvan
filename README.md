@@ -1,6 +1,9 @@
-<!-- Animated Capsule Header (Fixed URL + Custom Hex Color) -->
+<!-- Main Name Header (Reliable Styled Block) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blob&color=0:4c1d95,100:9333ea&height=280&section=header&text=JANDHYAM%20BHUVAN&fontSize=55&fontColor=f3e8ff&animation=twinkling&fontAlignY=45&desc=Data%20Science%20Student%20%7C%20Full-Stack%20Developer%20%7C%20Competitive%20Programmer&descSize=17&descAlignY=63&descColor=d8b4fe" width="100%" />
+  <br/>
+  <h1>✨ JANDHYAM BHUVAN ✨</h1>
+  <h3>Data Science Student • Full-Stack Developer • Competitive Programmer</h3>
+  <br/>
 </div>
 
 <!-- Animated Typing Tagline -->
