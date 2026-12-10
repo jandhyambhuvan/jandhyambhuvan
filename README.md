@@ -1,4 +1,4 @@
-👨‍💻 About Me
+[👨‍💻 About Me
 
 name: Jandhyam Bhuvan
 role: Software Developer & AI Explorer
@@ -24,3 +24,4 @@ Web & Cloud
 Note: Replace YOUR_GITHUB_USERNAME below with your actual GitHub username to activate your live stats!
 
 🐍 Contribution Snake Animation
+](https://github.com/jandhyambhuvan/jandhyambhuvan/blob/main/README.md)
