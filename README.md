@@ -1,6 +1,6 @@
-<!-- Animated Capsule Header with Gradient Blob & Name Animation -->
+<!-- Animated Capsule Header (Fixed URL + Custom Hex Color) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blob&color=gradient&customColorList=12,14,19,20&height=280&section=header&text=JANDHYAM%20BHUVAN&fontSize=58&fontColor=d8b4fe&animation=twinkling&fontAlignY=45&desc=Data%20Science%20Student%20%7C%20Full-Stack%20Developer%20%7C%20Competitive%20Programmer&descSize=18&descAlignY=63&descColor=c084fc" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=blob&color=0:4c1d95,100:9333ea&height=280&section=header&text=JANDHYAM%20BHUVAN&fontSize=55&fontColor=f3e8ff&animation=twinkling&fontAlignY=45&desc=Data%20Science%20Student%20%7C%20Full-Stack%20Developer%20%7C%20Competitive%20Programmer&descSize=17&descAlignY=63&descColor=d8b4fe" width="100%" />
 </div>
 
 <!-- Animated Typing Tagline -->
@@ -40,11 +40,11 @@
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 GitHub Analytics (Reliable Mirrors)
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jandhyambhuvan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=c084fc" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jandhyambhuvan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c084fc" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=jandhyambhuvan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=c084fc&text_color=e2e8f0" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jandhyambhuvan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=e2e8f0" />
 </div>
 
 ---
