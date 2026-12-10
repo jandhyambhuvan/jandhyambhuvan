@@ -1,9 +1,8 @@
-<!-- Main Name Header (Reliable Styled Block) -->
+<!-- Self-Hosted Animated SVG Header (Requires header.svg in your repo) -->
 <div align="center">
-  <br/>
-  <h1>✨ JANDHYAM BHUVAN ✨</h1>
-  <h3>Data Science Student • Full-Stack Developer • Competitive Programmer</h3>
-  <br/>
+  <a href="https://github.com/jandhyambhuvan">
+    <img src="./header.svg" width="100%" alt="Jandhyam Bhuvan Animated Header" />
+  </a>
 </div>
 
 <!-- Animated Typing Tagline -->
@@ -43,7 +42,7 @@
 
 ---
 
-### 📊 GitHub Analytics (Reliable Mirrors)
+### 📊 GitHub Analytics
 
 <div align="center">
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=jandhyambhuvan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=c084fc&text_color=e2e8f0" />
